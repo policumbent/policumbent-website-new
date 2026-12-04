@@ -15,6 +15,10 @@ const { t } = useTranslations(locale as Locale);
     <div class="wip-content">
       <h1>{t('competitions.comingSoon')}</h1>
       <p>{t('competitions.underConstruction')}</p>
+      <div class="competition-links">
+        <a href="https://old.policumbent.it/it/whpsc/" target="_blank" rel="noopener noreferrer" class="competition-link">{t('competitions.whpsc')}</a>
+        <a href="https://old.policumbent.it/it/european-speed-battle/" target="_blank" rel="noopener noreferrer" class="competition-link">{t('competitions.europeanSpeedBattle')}</a>
+      </div>
       <a href={`/${locale}`} class="back-link">{t('competitions.backToHome')}</a>
     </div>
   </main>
@@ -51,6 +55,25 @@ const { t } = useTranslations(locale as Locale);
     color: #F4F7ED;
     line-height: 1.6;
     margin-bottom: 2rem;
+  }
+
+  .competition-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 2rem;
+  }
+
+  .competition-link {
+    display: inline-block;
+    color: #F4F7ED;
+    text-decoration: underline;
+    font-size: 1.1rem;
+    transition: opacity 0.3s ease;
+  }
+
+  .competition-link:hover {
+    opacity: 0.8;
   }
 
   .back-link {

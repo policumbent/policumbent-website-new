@@ -44,8 +44,10 @@
   },
   "competitions": {
     "comingSoon": "Prossimamente",
-    "underConstruction": "Questa pagina è attualmente in costruzione. Torna a trovarci presto!",
-    "backToHome": "Torna alla Home"
+    "underConstruction": "Questa pagina è attualmente in costruzione. Visita il vecchio sito:",
+    "backToHome": "Torna alla Home",
+    "whpsc": "WHPSC (World Human Powered Speed Challenge)",
+    "europeanSpeedBattle": "European Speed Battle"
   },
   "contacts": {
     "title": "Contattaci",
