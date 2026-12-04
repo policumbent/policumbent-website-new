@@ -26,17 +26,25 @@ const { t } = useTranslations(locale as Locale);
     <section class="page-content prototype-content">
       <h1>{entry.data.title}</h1>
 
-      <div class="prototype-info">
-        <p class="category">{entry.data.category}</p>
-        <div class="info-row">
-          <span class="info-badge"><strong>{t('prototypes.season')}</strong> {entry.data.season}</span>
-          {
-            entry.data.speed && (
-              <span class="info-badge speed-badge"><strong>{t('prototypes.speed')}</strong> {entry.data.speed}</span>
-            )
-          }
-        </div>
-      </div>
+      {
+        (entry.data.category || entry.data.season || entry.data.speed) && (
+          <div class="prototype-info">
+            {entry.data.category && <p class="category">{entry.data.category}</p>}
+            <div class="info-row">
+              {
+                entry.data.season && (
+                  <span class="info-badge"><strong>{t('prototypes.season')}</strong> {entry.data.season}</span>
+                )
+              }
+              {
+                entry.data.speed && (
+                  <span class="info-badge speed-badge"><strong>{t('prototypes.speed')}</strong> {entry.data.speed}</span>
+                )
+              }
+            </div>
+          </div>
+        )
+      }
 
       <div class="prototype-text">
         <Content />

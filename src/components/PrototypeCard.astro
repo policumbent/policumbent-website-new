@@ -18,9 +18,9 @@ const { image, name, years, category, link, yearsLabel = 'Years of activity:', l
       <img src={image} alt={name} loading="lazy" />
     </div>
     <div class="content">
-      <p class="season">{yearsLabel} {years}</p>
+      {years && <p class="season">{yearsLabel} {years}</p>}
       <h3 class="name">{name}</h3>
-      <p class="category">{category}</p>
+      {category && <p class="category">{category}</p>}
       <p class="link" set:html={learnMoreLabel} />
     </div>
   </div>
